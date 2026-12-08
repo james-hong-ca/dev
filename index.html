@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>James Hong — Web & E-Commerce Automation Developer</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --badge-bg: #eff6ff;
+      --badge-text: #1e40af;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #3b82f6;
+        --accent-hover: #60a5fa;
+        --badge-bg: #1e3a8a;
+        --badge-text: #dbeafe;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    main { max-width: 820px; margin: 0 auto; }
+    header.hero { margin-bottom: 2.5rem; }
+    .status {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+    h1 { font-size: 2.25rem; margin: 0 0 0.5rem 0; line-height: 1.2; }
+    h2 { font-size: 1.4rem; margin: 2.5rem 0 1rem 0; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+    h3 { font-size: 1.15rem; margin: 0 0 0.25rem 0; }
+    h4 { font-size: 1rem; margin: 0 0 0.4rem 0; }
+    .lead { font-size: 1.1rem; color: var(--muted); max-width: 650px; margin: 0 0 1.25rem 0; }
+    .actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 0.55rem 1.1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .btn.secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn.secondary:hover { border-color: var(--accent); }
+    article.card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.4rem;
+      margin-bottom: 1.25rem;
+    }
+    .meta { color: var(--muted); font-size: 0.9rem; margin: 0 0 0.85rem 0; }
+    ul { margin: 0 0 1rem 0; padding-left: 1.25rem; }
+    li { margin-bottom: 0.4rem; }
+    .badges { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .badge {
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1rem;
+    }
+    .grid .card { margin-bottom: 0; }
+    .grid p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    
+    <!-- Intro / Header -->
+    <header class="hero">
+      <span class="status">Open to Opportunities • Toronto, ON</span>
+      <h1>James Hong</h1>
+      <p class="lead">
+        <strong>JavaScript &amp; Node.js Developer</strong> specializing in e-commerce product automation, 
+        custom WordPress development, and bulk data pipelines.
+      </p>
+      <div class="actions">
+        <a href="http://linkedin.com/in/james-hong-ca" role="button" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:james.hong11@outlook.com" role="button" class="secondary">Email Me</a>
+      </div>
+    </header>
+
+    <!-- Featured Commercial Experience & Projects -->
+    <section id="featured">
+      <h2>Featured Experience &amp; Projects</h2>
+
+      <article class="card">
+        <h3>TRADER Corporation — TAdvantage</h3>
+        <p class="meta">Role: Technical Advisor • Custom WordPress &amp; Frontend Maintenance</p>
+        <ul>
+          <li>Maintained and modified custom WordPress builds across thousands of automotive dealer websites across Canada.</li>
+          <li>Implemented frontend code updates, bug fixes, and feature improvements using JavaScript, jQuery, HTML, and CSS.</li>
+          <li>Partnered directly with customer service teams via Salesforce to resolve technical client requests quickly and reliably.</li>
+        </ul>
+        <div class="badges">
+          <span class="badge">JavaScript</span>
+          <span class="badge">jQuery</span>
+          <span class="badge">WordPress</span>
+          <span class="badge">HTML5 / CSS3</span>
+          <span class="badge">Salesforce</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Auto Intelligent — Jackson Buy</h3>
+        <p class="meta">Role: Backend Developer &amp; Web Merchandiser • E-Commerce Automation</p>
+        <ul>
+          <li>Designed, built, and deployed solo Node.js and Puppeteer browser automation scripts to scrape and calculate shipping data for 1,000+ AliExpress products—eliminating recurring third-party SaaS costs.</li>
+          <li>Integrated product data and images via APIs (DSers/AliExpress) and built JavaScript/CLI pipelines to stream and convert JSON into bulk CSV imports.</li>
+          <li>Automated catalog pricing and product updates across both Shopify and WordPress + WooCommerce storefronts.</li>
+        </ul>
+        <div class="badges">
+          <span class="badge">Node.js</span>
+          <span class="badge">Puppeteer</span>
+          <span class="badge">JavaScript</span>
+          <span class="badge">Shopify</span>
+          <span class="badge">WooCommerce</span>
+          <span class="badge">JSON / CSV</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Auto Intelligent — Lalaverse Mall</h3>
+        <p class="meta">Role: Full-Stack Developer • Process Automation &amp; Documentation</p>
+        <ul>
+          <li>Automated browser workflows with Puppeteer and Node.js to import product listings, saving hundreds of hours of manual data entry.</li>
+          <li>Refactored legacy automation scripts and wrote clear terminal documentation to improve code maintainability for fellow developers.</li>
+          <li>Set up and managed digital storefront operations on OpenSea.</li>
+        </ul>
+        <div class="badges">
+          <span class="badge">Node.js</span>
+          <span class="badge">Puppeteer</span>
+          <span class="badge">JavaScript</span>
+          <span class="badge">Technical Documentation</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- Core Skills -->
+    <section id="skills">
+      <h2>Core Technical Skills</h2>
+      <div class="grid">
+        <article class="card">
+          <h4>Languages &amp; Web</h4>
+          <p>JavaScript (ES6+), Node.js, HTML5, CSS3, jQuery, PHP</p>
+        </article>
+        <article class="card">
+          <h4>Automation &amp; Data</h4>
+          <p>Puppeteer (Headless Chrome), REST APIs, Web Scraping, JSON/CSV Data Pipelines</p>
+        </article>
+        <article class="card">
+          <h4>Platforms &amp; Tools</h4>
+          <p>WordPress, Shopify, WooCommerce, Salesforce, Remix, Apache</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Additional Projects -->
+    <section id="more-projects">
+      <h2>Additional Projects</h2>
+      <article class="card">
+        <ul style="margin-bottom: 0;">
+          <li><strong>One app CRM</strong> — Full-stack web application built with Remix and JavaScript.</li>
+          <li><strong>SpeakingFit</strong> — Full-stack web platform developed using HTML5, CSS, JavaScript, PHP, and Apache.</li>
+          <li><strong>Creatorlink</strong> — Full-stack web application built with HTML5, CSS, JavaScript, and PHP.</li>
+          <li><strong>Virtue Poker &amp; Dorado</strong> — User experience (UX) design and interface wireframing.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>James Hong • Toronto, Ontario, Canada</p>
+    </footer>
+
+  </main>
+</body>
+</html>
+
