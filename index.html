@@ -120,6 +120,47 @@
     .actions a:hover {
       opacity: 0.9;
     }
+   /* Portfolio Visual Gallery (Pico CSS compatible) */
+  .showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+    margin-top: 1rem;
+  }
+
+  .showcase-card {
+    margin-bottom: 0;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .showcase-card img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: var(--pico-border-radius, 6px);
+    border: 1px solid var(--pico-muted-border-color, #e2e8f0);
+    margin-bottom: 0.85rem;
+    transition: transform 0.2s ease;
+  }
+
+  .showcase-card img:hover {
+    transform: scale(1.02);
+  }
+
+  .showcase-card h4 {
+    margin-bottom: 0.35rem;
+    font-size: 1.05rem;
+  }
+
+  .showcase-card p {
+    font-size: 0.9rem;
+    margin-bottom: 0;
+    color: var(--pico-muted-color);
+  }
+
   </style>
 </head>
 <body>
@@ -159,6 +200,37 @@
           <span class="badge">Salesforce</span>
         </div>
       </article>
+
+      <section id="visual-showcase">
+        <h3>Live WordPress &amp; E-Commerce Catalogs</h3>
+        <p>Production websites maintained across major Canadian automotive dealer groups:</p>
+
+        <div class="showcase-grid">
+          <article class="showcase-card">
+            <a href="img/lexus-south-pointe.webp" target="_blank" rel="noopener">
+              <img src="img/lexus-south-pointe.webp" alt="Lexus South Pointe WordPress inventory grid with pricing tooltips" width="800" height="500" loading="lazy" decoding="async">
+            </a>
+            <h4>Lexus South Pointe</h4>
+            <p>Maintained custom WordPress inventory grids, dynamic pricing tooltips, and rich-media video integrations across 270+ listings.</p>
+          </article>
+
+          <article class="showcase-card">
+            <a href="img/kelowna-bmw.webp" target="_blank" rel="noopener">
+              <img src="img/kelowna-bmw.webp" alt="Kelowna BMW vehicle detail page showing custom demo discount breakdown" width="800" height="500" loading="lazy" decoding="async">
+            </a>
+            <h4>Kelowna BMW</h4>
+            <p>Engineered custom demo-discount pricing displays and page-detection logic for high-value vehicle detail pages.</p>
+          </article>
+
+          <article class="showcase-card">
+            <a href="img/steele-hyundai.webp" target="_blank" rel="noopener">
+              <img src="img/steele-hyundai.webp" alt="Steele Hyundai responsive product catalog and filtering layout" width="800" height="500" loading="lazy" decoding="async">
+            </a>
+            <h4>Steele Hyundai</h4>
+            <p>Managed responsive product card layouts, promotional UI components, and catalog filtering on high-traffic dealership pages.</p>
+          </article>
+        </div>
+      </section>
 
       <article class="card">
         <h3>Auto Intelligent — Jackson Buy</h3>
