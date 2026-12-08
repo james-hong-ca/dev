@@ -160,7 +160,36 @@
     margin-bottom: 0;
     color: var(--pico-muted-color);
   }
+  /* Marketing Collateral Split-Card (Pico CSS compatible) */
+  .collateral-card {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 1.5rem;
+    align-items: center;
+    padding: 1.25rem;
+    margin-top: 1rem;
+  }
 
+  .collateral-card img {
+    width: 100%;
+    height: auto;
+    max-height: 280px;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: var(--pico-border-radius, 6px);
+    border: 1px solid var(--pico-muted-border-color, #e2e8f0);
+    transition: transform 0.2s ease;
+  }
+
+  .collateral-card img:hover {
+    transform: scale(1.02);
+  }
+
+  @media (max-width: 600px) {
+    .collateral-card {
+      grid-template-columns: 1fr;
+    }
+  }
   </style>
 </head>
 <body>
@@ -284,6 +313,20 @@
           <p>WordPress, Shopify, WooCommerce, Salesforce, Remix, Apache</p>
         </article>
       </div>
+    </section>
+
+    <section id="marketing-collateral">
+      <h2>Marketing &amp; Content Samples</h2>
+      <article class="collateral-card">
+        <a href="img/smd-led-datasheet.webp" target="_blank" rel="noopener">
+          <img src="img/smd-led-datasheet.webp" alt="Northlight Optoelectronics Product Datasheet created in Canva" width="440" height="560" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h4>HIGH-POWER SMD LED SERIES Product Specification Datasheet (Canva)</h4>
+          <p>Sample 1-page technical brochure designed in Canva to showcase structured product specifications, clean visual hierarchy, and B2B order inquiry formatting for hardware and electronics catalogs.</p>
+          <small><strong>Tools:</strong> Canva, Layout &amp; Typography, WebP Optimization</small>
+        </div>
+      </article>
     </section>
 
     <!-- Additional Projects -->
